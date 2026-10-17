@@ -54,17 +54,18 @@ Campos de entrada:
 - Sangria / outras saídas (R$)
 - Taxa motoboy (R$)
 - Observações
-- Fundo inicial / troco (R$)
 - Sangria em dinheiro (R$)
 - Dinheiro contado no caixa (R$)
 - Taxa de crédito (%)
 - Taxa de débito (%)
 
+**Não criar campo de fundo inicial, fundo de caixa ou troco. Essa informação não será controlada pelo aplicativo.**
+
 Calcular automaticamente:
 - Total de vendas = dinheiro + crédito + débito + Pix
 - Total de saídas = refeição funcionários + sangria/outras saídas + taxa motoboy
 - Saldo do dia = total de vendas - total de saídas
-- Dinheiro esperado no caixa = fundo inicial + vendas em dinheiro - sangria em dinheiro
+- Dinheiro esperado no caixa = vendas em dinheiro - sangria em dinheiro
 - Diferença de caixa = dinheiro contado - dinheiro esperado
 - Taxa de crédito em R$ = crédito × percentual de crédito
 - Crédito líquido = crédito - taxa de crédito em R$
@@ -81,7 +82,6 @@ Criar uma tela específica para fechamento por loja e data.
 Campos:
 - Data
 - Loja
-- Fundo inicial / troco
 - Vendas em dinheiro
 - Sangria em dinheiro
 - Dinheiro esperado
@@ -89,6 +89,8 @@ Campos:
 - Diferença
 - Responsável
 - Observações
+
+**Não incluir fundo inicial, fundo de caixa ou troco.**
 
 Mostrar visualmente:
 - Caixa conferido quando diferença = 0
@@ -168,6 +170,8 @@ Usar moeda brasileira BRL e datas no padrão brasileiro.
 Não criar campos desnecessários.
 
 Priorizar rapidez no lançamento diário.
+
+Não exibir nem solicitar fundo de caixa, fundo inicial ou troco em nenhuma tela.
 
 ## Regra importante
 
